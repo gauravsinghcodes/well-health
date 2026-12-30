@@ -180,13 +180,10 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         ];
       });
 
-      pushToast(
-        `Added ${product.shortName}`,
-        `${course.label}${isSubscribe ? ' • Subscribe & Save' : ''}`,
-        'accent'
-      );
       if (options?.openDrawer !== false) {
         setCartOpen(true);
+      } else {
+        pushToast(`Added ${product.shortName}`, course.label, 'accent');
       }
     },
     [pushToast]
@@ -208,17 +205,11 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   const toggleWishlist = useCallback(
     (product: Product) => {
-      setWishlist((prev) => {
-        const exists = prev.includes(product.id);
-        if (exists) {
-          pushToast(`Removed from wishlist`, product.shortName);
-          return prev.filter((id) => id !== product.id);
-        }
-        pushToast(`Saved to wishlist`, product.shortName, 'default');
-        return [...prev, product.id];
-      });
+      const exists = wishlist.includes(product.id);
+      pushToast(exists ? 'Removed from wishlist' : 'Saved to wishlist', product.shortName);
+      setWishlist(prev => exists ? prev.filter(id => id !== product.id) : [...prev, product.id]);
     },
-    [pushToast]
+    [pushToast, wishlist]
   );
 
   const isWishlisted = useCallback(

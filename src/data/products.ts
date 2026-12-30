@@ -156,7 +156,7 @@ export const WELLNESS_GOALS: WellnessGoal[] = [
     title: 'Skin Glow & Collagen',
     shortTitle: 'Skin Glow',
     description: 'L-Glutathione, Collagen, Hyaluronic Acid & Vitamin C effervescents.',
-    image: '/images/studio/glutofizz.jpg',
+    image: '/images/range/glutofizz-sm.webp',
     accent: '#E06319',
   },
   {
@@ -164,7 +164,7 @@ export const WELLNESS_GOALS: WellnessGoal[] = [
     title: 'Weight & Gut Health',
     shortTitle: 'Gut Health',
     description: 'Raw Apple Cider Vinegar with the Mother in crisp apple fizz.',
-    image: '/images/studio/slimfizz.jpg',
+    image: '/images/range/slimfizz-sm.webp',
     accent: '#B6332D',
   },
   {
@@ -172,7 +172,7 @@ export const WELLNESS_GOALS: WellnessGoal[] = [
     title: 'Immunity & Hydration',
     shortTitle: 'Immunity & Hydration',
     description: 'Vitamin C 1000mg + Zinc + D3 and balanced daily electrolytes.',
-    image: '/images/studio/electrofizz.jpg',
+    image: '/images/range/electrofizz-sm.webp',
     accent: '#1E6C8E',
   },
   {
@@ -180,7 +180,7 @@ export const WELLNESS_GOALS: WellnessGoal[] = [
     title: 'Hair, Skin & Keratin',
     shortTitle: 'Hair & Keratin',
     description: 'D-Biotin 10,000 mcg with bamboo silica, zinc & folate.',
-    image: '/images/studio/biotinfizz.jpg',
+    image: '/images/range/biotinfizz-sm.webp',
     accent: '#912541',
   },
   {
@@ -188,7 +188,7 @@ export const WELLNESS_GOALS: WellnessGoal[] = [
     title: 'Recovery & Relaxation',
     shortTitle: 'Evening Calm',
     description: 'Chelated Magnesium Glycinate, L-Theanine & Vitamin B6.',
-    image: '/images/studio/magnefizz.jpg',
+    image: '/images/range/magnefizz-sm.webp',
     accent: '#1B3B2F',
   },
   {
@@ -196,7 +196,7 @@ export const WELLNESS_GOALS: WellnessGoal[] = [
     title: 'Wellness Combos',
     shortTitle: 'Combos',
     description: 'Thoughtfully paired routines for added everyday value.',
-    image: '/images/studio/combo-duo.jpg',
+    image: '/images/range/combo-duo-sm.webp',
     accent: '#C96A1E',
   },
 ];
@@ -222,7 +222,7 @@ export const PRODUCTS: Product[] = [
     tubeColorHex: '#E06319',
     capColorHex: '#FAF7F2',
     tintBgHex: '#FDF0E6',
-    images: ['/images/studio/glutofizz.jpg', '/images/original/glutofizz.jpg'],
+    images: ['/images/range/glutofizz-sm.webp', '/images/studio/glutofizz.webp', '/images/original/glutofizz.jpg'],
     sourceImages: ['/images/original/glutofizz.jpg'],
     shortDescription:
       'L-Glutathione, Collagen, Vitamin C, Hyaluronic Acid & Vitamin E in a refreshing Orange Flavour effervescent tablet.',
@@ -304,10 +304,10 @@ export const PRODUCTS: Product[] = [
     badges: ['Bestseller', '23% Off'],
     bestsellerRank: 2,
     accentHex: '#B6332D',
-    tubeColorHex: '#F3EDE2',
-    capColorHex: '#B6332D',
+    tubeColorHex: '#B5142B',
+    capColorHex: '#FAF7F2',
     tintBgHex: '#F9ECEA',
-    images: ['/images/studio/slimfizz.jpg', '/images/original/slimfizz.jpg'],
+    images: ['/images/range/slimfizz-sm.webp', '/images/original/slimfizz.jpg'],
     sourceImages: ['/images/original/slimfizz.jpg'],
     shortDescription:
       'Apple Cider Vinegar with the Mother, Pomegranate Extract, Vitamin B6 & Vitamin B12 in a crisp Apple Flavour tablet.',
@@ -387,7 +387,7 @@ export const PRODUCTS: Product[] = [
     tubeColorHex: '#E06319',
     capColorHex: '#132E24',
     tintBgHex: '#F7EFE3',
-    images: ['/images/studio/combo-duo.jpg', '/images/original/combo-duo.jpg'],
+    images: ['/images/range/combo-duo-sm.webp', '/images/studio/combo-duo.webp', '/images/original/combo-duo.jpg'],
     sourceImages: ['/images/original/combo-duo.jpg', '/images/original/glutofizz.jpg', '/images/original/slimfizz.jpg'],
     shortDescription:
       '1× Glutofizz (L-Glutathione + Collagen) paired with 1× Slimfizz (ACV with the Mother) for a complete 40-tablet duo.',
@@ -468,7 +468,7 @@ export const PRODUCTS: Product[] = [
     tubeColorHex: '#D95C12',
     capColorHex: '#FAF7F2',
     tintBgHex: '#FDF1E5',
-    images: ['/images/studio/immunofizz.jpg'],
+    images: ['/images/range/immunofizz-sm.webp', '/images/studio/immunofizz.webp'],
     sourceImages: [],
     shortDescription:
       'Natural Amla Extract (Vitamin C 1000mg), Elemental Zinc (10mg) & Vitamin D3 (400 IU) in a tangy orange fizz.',
@@ -540,9 +540,9 @@ export const PRODUCTS: Product[] = [
     bestsellerRank: 5,
     accentHex: '#1E6C8E',
     tubeColorHex: '#1877A6',
-    capColorHex: '#0F2B4D',
+    capColorHex: '#FAF7F2',
     tintBgHex: '#EBF3F7',
-    images: ['/images/studio/electrofizz.jpg'],
+    images: ['/images/range/electrofizz-sm.webp', '/images/studio/electrofizz.webp'],
     sourceImages: [],
     shortDescription:
       'Sodium, Potassium, Magnesium, Chloride & Energy B-Vitamins in a crisp, caffeine-free Lemon Lime hydration tablet.',
@@ -619,7 +619,7 @@ export const PRODUCTS: Product[] = [
     tubeColorHex: '#9E1F3E',
     capColorHex: '#FAF7F2',
     tintBgHex: '#F9ECEF',
-    images: ['/images/studio/biotinfizz.jpg'],
+    images: ['/images/range/biotinfizz-sm.webp', '/images/studio/biotinfizz.webp'],
     sourceImages: [],
     shortDescription:
       'D-Biotin (10,000 mcg), Bamboo Shoot Silica, Zinc, Selenium & Folate in a refreshing Mixed Berry effervescent drink.',
@@ -693,9 +693,9 @@ export const PRODUCTS: Product[] = [
     bestsellerRank: 7,
     accentHex: '#1B3B2F',
     tubeColorHex: '#1B6B3A',
-    capColorHex: '#0F2B4D',
+    capColorHex: '#FAF7F2',
     tintBgHex: '#E8F0EA',
-    images: ['/images/studio/magnefizz.jpg'],
+    images: ['/images/range/magnefizz-sm.webp', '/images/studio/magnefizz.webp'],
     sourceImages: [],
     shortDescription:
       'Chelated Magnesium Glycinate (250mg), L-Theanine (100mg) & Vitamin B6 for evening calm and muscle relaxation.',
@@ -804,11 +804,16 @@ export const INGREDIENT_SPOTLIGHTS: IngredientSpotlightItem[] = [
   },
 ];
 
-export const ANNOUNCEMENTS = [
-  'Complimentary Express Delivery on orders above ₹999 • Moisture-Lock 20-Tablet Tubes',
-  'Save 10% on 2-Tube Courses & 18% on 3-Tube Courses — Plus Extra 12% on Subscribe & Save',
-  'Curated Glow & Light Duo (Glutofizz + Slimfizz) — Save ₹449 off MRP today',
-];
+export function matchesProduct(product: Product, query: string) {
+  const goal = WELLNESS_GOALS.find(g => g.slug === product.goal);
+  const fields = [product.name, product.shortName, product.flavour, product.tagline,
+    product.stagingCategory, goal?.title, ...product.ingredients];
+  return fields.join(' ').toLowerCase().includes(query.trim().toLowerCase());
+}
+
+export function largePhoto(product: Product) {
+  return product.images[0].replace('-sm.webp', '.webp');
+}
 
 export function getProductBySlug(slug: string): Product | undefined {
   return PRODUCTS.find((p) => p.slug === slug);
