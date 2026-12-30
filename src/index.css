@@ -1,0 +1,146 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+@theme {
+  --color-forest: #132e24;
+  --color-forest-deep: #0c1f18;
+  --color-forest-mid: #1b3b2f;
+  --color-forest-soft: #264d3e;
+  --color-ivory: #faf7f2;
+  --color-cream: #f3ede2;
+  --color-beige: #e6ddd0;
+  --color-sand: #d8cbb8;
+  --color-sage: #738a74;
+  --color-sage-light: #e7ede6;
+  --color-citrus: #e06319;
+  --color-citrus-hover: #c55110;
+  --color-citrus-soft: #fdf0e6;
+  --color-charcoal: #1e2220;
+  --color-muted: #5a615d;
+
+  --font-display: "Cormorant Garamond", "Instrument Serif", Georgia, serif;
+  --font-serif: "Instrument Serif", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  --background: 40 38% 97%;
+  --foreground: 150 6% 13%;
+  --card: 37 36% 95%;
+  --card-foreground: 150 6% 13%;
+  --popover: 40 38% 97%;
+  --popover-foreground: 150 6% 13%;
+  --primary: 158 41% 13%;
+  --primary-foreground: 40 38% 97%;
+  --secondary: 37 36% 92%;
+  --secondary-foreground: 158 41% 13%;
+  --muted: 37 26% 88%;
+  --muted-foreground: 146 4% 37%;
+  --accent: 22 80% 49%;
+  --accent-foreground: 40 38% 97%;
+  --border: 35 24% 84%;
+  --ring: 158 41% 13%;
+  --radius: 0.75rem;
+}
+
+@layer base {
+  html {
+    background-color: #faf7f2;
+    color: #1e2220;
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #faf7f2;
+    color: #1e2220;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.editorial-serif {
+  font-family: var(--font-serif);
+}
+
+.editorial-italic {
+  font-family: var(--font-display);
+  font-style: italic;
+}
+
+.grain-overlay {
+  position: relative;
+}
+
+.grain-overlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: radial-gradient(#132e24 0.55px, transparent 0.55px);
+  background-size: 4px 4px;
+  z-index: 1;
+}
+
+/* Custom subtle scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes gentle-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: gentle-marquee 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes fizz-rise {
+  0% {
+    transform: translateY(0) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-90px) scale(1.15);
+    opacity: 0;
+  }
+}
+
+.animate-fizz {
+  animation: fizz-rise 3.6s ease-in infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-fizz {
+    animation: none;
+  }
+}
