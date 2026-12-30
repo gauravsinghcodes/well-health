@@ -40,7 +40,7 @@ export function Footer() {
             <p>© 2026 WellHealth Pharma &amp; Wellness</p>
             <p>
               Developed and maintained by{' '}
-              <a href="https://thinkbuild.in" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.thinkbuild.in" target="_blank" rel="noopener noreferrer">
                 ThinkBuild
               </a>
             </p>
